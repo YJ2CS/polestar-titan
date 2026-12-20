@@ -14,6 +14,10 @@ skill for your task:
 | Addon behaviour (reminders, map pins, the arrow's logic) | polestar-contributing; a Lua fix with its test, not touched by Forge |
 | Dungeon and lookup entries (entrances, pick-ups) | polestar-contributing; the data is in `tools/lib/codex/` |
 | Writing a separate community addon (guide pack) | [skills/polestar-guide-pack/SKILL.md](skills/polestar-guide-pack/SKILL.md) |
+| Working on the `titan` fork (addon changes, upstream merges, 3.80.2 errors) | [docs/TITAN.md](docs/TITAN.md) |
+
+On the `titan` branch, `docs/TITAN.md` governs the interface version, the
+3.80.2 compatibility patches and the upstream merge workflow.
 
 The rules that hold for every task:
 
