@@ -142,7 +142,7 @@ local function relayout(obj, kind)
 		if obj.Resize then obj:Resize() end
 	elseif kind == KIND_GREETING then
 		local icon = obj.Icon
-		obj:SetHeight(max((obj:GetTextHeight() or 0) + 2, icon and icon:GetHeight() or 0))
+		obj:SetHeight(max(((obj.GetTextHeight and obj:GetTextHeight()) or 0) + 2, icon and icon:GetHeight() or 0))
 	end
 end
 

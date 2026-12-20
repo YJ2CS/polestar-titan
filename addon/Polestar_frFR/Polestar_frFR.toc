@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar - French
 ## Notes: Guide texts and the game's names (quests, NPCs, objects, items, instances and more) in French for Polestar. Loaded on demand on a French client.
 ## Title-deDE: Polestar - Französisch

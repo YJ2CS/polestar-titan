@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar - Turkish
 ## Notes: Interface and guide texts in Turkish for Polestar. There is no Turkish game client: chosen with Polestar's Language setting, the game's names stay the client's.
 ## Title-deDE: Polestar - Türkisch

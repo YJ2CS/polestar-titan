@@ -16,7 +16,22 @@ Polestar = ns
 ns.LoginStamps = { start = debugprofilestop and debugprofilestop() or nil, startKB = collectgarbage("count"), loads = {} }
 
 ns.name = ADDON
-ns.version = (C_AddOns and C_AddOns.GetAddOnMetadata and C_AddOns.GetAddOnMetadata(ADDON, "Version")) or "dev"
+-- 3.80.2 can raise from C_AddOns.GetAddOnMetadata ("bad argument #1"); read
+-- TOC metadata through pcall, with the legacy global as a second try.
+local function readAddOnMetadata(name, field)
+	if type(name) ~= "string" and type(name) ~= "number" then return nil end
+	if C_AddOns and C_AddOns.GetAddOnMetadata then
+		local ok, v = pcall(C_AddOns.GetAddOnMetadata, name, field)
+		if ok and type(v) == "string" then return v end
+	end
+	if GetAddOnMetadata then
+		local ok, v = pcall(GetAddOnMetadata, name, field)
+		if ok and type(v) == "string" then return v end
+	end
+	return nil
+end
+ns.GetAddOnMetadata = readAddOnMetadata
+ns.version = readAddOnMetadata(ADDON, "Version") or "dev"
 -- The release stage, the one place it is set: shown as a chip beside the
 -- version (the shell sidebar, About). nil once Polestar is released.
 ns.stage = "Beta"
@@ -41,7 +56,7 @@ ns.dungeonRoute = false
 -- The pack docs online: the TOC's X-Website (the public repository, added at
 -- publication) plus the path of docs/PACKS.md. nil without that field.
 function ns.DocsURL()
-	local site = C_AddOns and C_AddOns.GetAddOnMetadata and C_AddOns.GetAddOnMetadata(ADDON, "X-Website")
+	local site = ns.GetAddOnMetadata(ADDON, "X-Website")
 	site = type(site) == "string" and site:gsub("/+$", "") or ""
 	if site == "" then return nil end
 	return site .. "/blob/HEAD/docs/PACKS.md"
@@ -344,8 +359,7 @@ local blocked = {}
 local function ownAddon(addon)
 	if addon == ADDON then return true end
 	if not addon:find("^Polestar_") then return false end
-	local get = C_AddOns and C_AddOns.GetAddOnMetadata
-	local author = get and get(addon, "Author")
+	local author = ns.GetAddOnMetadata(addon, "Author")
 	return type(author) == "string" and (author == "Polestar" or author:find("^Polestar;") ~= nil)
 end
 ns.OwnAddon = ownAddon

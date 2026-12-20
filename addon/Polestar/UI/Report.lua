@@ -481,7 +481,7 @@ local function otherAddons(withVersions)
 	local count = A.GetNumAddOns or GetNumAddOns
 	local info = A.GetAddOnInfo or GetAddOnInfo
 	local loaded = A.IsAddOnLoaded or IsAddOnLoaded
-	local meta = A.GetAddOnMetadata or GetAddOnMetadata
+	local meta = ns.GetAddOnMetadata
 	local list = {}
 	if not (count and info and loaded) then return list end
 	for i = 1, count() do

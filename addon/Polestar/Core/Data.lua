@@ -163,10 +163,8 @@ end
 Data.Installed = installed
 
 local function versionOf(name)
-	local get = C_AddOns and C_AddOns.GetAddOnMetadata
-	if not get then return nil end
-	local ok, v = pcall(get, name, "Version")
-	v = ok and readable(v) or nil
+	local v = ns.GetAddOnMetadata(name, "Version")
+	v = v and readable(v) or nil
 	return type(v) == "string" and v ~= "" and v or nil
 end
 

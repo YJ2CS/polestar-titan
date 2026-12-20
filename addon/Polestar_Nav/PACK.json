@@ -213,8 +213,8 @@
 	},
 	"loaders": {
 		"Nav/Nav.xml": "bc4b89221745debbec977f696dfa3d12a18e85bf8c417803915e86c233397c37",
-		"Polestar_Nav_EK/Polestar_Nav_EK.toc": "43358c7330adcd5b648ddbe714cb498cf7303bd98adc1329b995b7678e0869c3",
-		"Polestar_Nav_Kalimdor/Polestar_Nav_Kalimdor.toc": "ad413f775cd64f9e084e531e5bd4897ab41ffcacc08f5429846ff9abb13032f0",
-		"Polestar_Nav/Polestar_Nav.toc": "cb67dd1b5a306151046a9fa0259cdb565e92232c502aa4539d3a37d1639c2b13"
+		"Polestar_Nav_EK/Polestar_Nav_EK.toc": "b2205622b0431426fb33ed12885b52aadfd3f99446a6df344c1aa7fa6f1c00e0",
+		"Polestar_Nav_Kalimdor/Polestar_Nav_Kalimdor.toc": "2da4e2caed354c72893e3054fa02c9556adc3bd38ff7d322e2206020ea05ec5c",
+		"Polestar_Nav/Polestar_Nav.toc": "bbc35fd0aee63505d7c709d6d78acb7ae5e4d289c1edf6f7b58dfa240b43067e"
 	}
 }

@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Free Mode
 ## Notes: Part of Polestar: Free mode, your own quests as a guide, and the guide that hands in your finished quests. Loaded when one of them opens.
 ## Title-deDE: Polestar-Freimodus

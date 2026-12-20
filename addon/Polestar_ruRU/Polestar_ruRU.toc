@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar - Russian
 ## Notes: Guide texts and the game's names (quests, NPCs, objects, items, instances and more) in Russian for Polestar. Loaded on demand on a Russian client.
 ## Title-deDE: Polestar - Russisch

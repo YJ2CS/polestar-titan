@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar - Chinese (simplified)
 ## Notes: Guide texts and the game's names (quests, NPCs, objects, items, instances and more) in Chinese (simplified) for Polestar. Loaded on demand on a Chinese (simplified) client.
 ## Title-deDE: Polestar - Chinesisch (vereinfacht)

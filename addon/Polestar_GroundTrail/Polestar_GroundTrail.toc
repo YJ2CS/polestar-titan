@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Ground Trail
 ## Notes: Part of Polestar: the ground trail, sparkles ahead of you along your route. Loaded when you turn it on.
 ## Title-deDE: Polestar-Bodenspur

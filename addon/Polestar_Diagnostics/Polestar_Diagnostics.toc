@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Diagnostics
 ## Notes: Records frame times, every addon's CPU and memory, garbage collection and game events through a play session, to find what causes hitches. /psdiag
 ## Title-deDE: Polestar: Diagnose

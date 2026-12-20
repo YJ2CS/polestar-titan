@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar
 ## Notes: Leveling guides for World of Warcraft: Forever.
 ## Title-deDE: Polestar

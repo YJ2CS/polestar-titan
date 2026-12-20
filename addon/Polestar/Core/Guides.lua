@@ -1004,8 +1004,7 @@ function ns.RegisterPack(meta)
 	if type(addon) == "string" and Own.isDemand(addon) then Own.markDemand(id, addon) end
 	if type(meta.format) ~= "number" then return refuse(r, L["The pack is missing format."]) end
 	if not Guides.FORMATS[meta.format] then
-		local needs = type(addon) == "string" and C_AddOns and C_AddOns.GetAddOnMetadata
-			and C_AddOns.GetAddOnMetadata(addon, "X-Polestar-Needs") or nil
+		local needs = type(addon) == "string" and ns.GetAddOnMetadata(addon, "X-Polestar-Needs") or nil
 		r.status = "too-new"
 		r.needs = type(needs) == "string" and needs ~= "" and escape(needs) or nil
 		r.reason = tooNewReason(r.needs)
@@ -1601,7 +1600,7 @@ ns.OnInit(function()
 end)
 
 local function meta(addon, field)
-	local v = C_AddOns.GetAddOnMetadata(addon, field)
+	local v = ns.GetAddOnMetadata(addon, field)
 	return type(v) == "string" and v ~= "" and v or nil
 end
 
@@ -1666,7 +1665,7 @@ end
 
 function Guides.ScanInstalled()
 	local A = C_AddOns
-	if not (A and A.GetNumAddOns and A.GetAddOnInfo and A.GetAddOnMetadata and A.IsAddOnLoaded) then return end
+	if not (A and A.GetNumAddOns and A.GetAddOnInfo and A.IsAddOnLoaded) then return end
 	-- The character as the client's own AddOn list names it (its GUID): a
 	-- name alone is not one character on Forever, whose names carry a surname.
 	local C = ns.Compat

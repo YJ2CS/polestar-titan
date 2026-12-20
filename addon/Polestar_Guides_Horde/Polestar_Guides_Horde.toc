@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Guides (Horde)
 ## Notes: Horde guides of Polestar Guides, with each Horde race's walks. Loaded on demand for Horde characters.
 ## Title-deDE: Polestar Guides (Horde)

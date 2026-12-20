@@ -61,11 +61,11 @@ fn check_tree_names_a_bare_tip_as_the_pack_check_does() {
 #[test]
 fn the_toc_is_generated_with_the_credits_the_format_and_the_marker() {
 	let (_, files) = build();
-	assert_eq!(core_interface(&repo()).unwrap(), "16001");
+	assert_eq!(core_interface(&repo()).unwrap(), "38002");
 	assert_eq!(
 		files["PolestarPack_MiniPack.toc"],
 		[
-			"## Interface: 16001",
+			"## Interface: 38002",
 			"## Title: Polestar Community: Mini Pack",
 			"## Notes: Community addon for Polestar by Ann",
 			"## Author: Ann",

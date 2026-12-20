@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Skin Example
 ## Notes: An example skin for Polestar (Moonlit), for skin authors. Not part of Polestar's release.
 ## Title-deDE: Polestar: Design-Beispiel

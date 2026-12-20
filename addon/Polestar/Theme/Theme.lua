@@ -2119,7 +2119,7 @@ function Theme.OwnFont(region)
 	ownFontCount = ownFontCount + 1
 	local font = CreateFont("PolestarBoxFont" .. ownFontCount)
 	local shared = region:GetFontObject()
-	if shared then
+	if shared and font.CopyFontObject then
 		font:CopyFontObject(shared)
 	else
 		local path, size, flags = region:GetFont()

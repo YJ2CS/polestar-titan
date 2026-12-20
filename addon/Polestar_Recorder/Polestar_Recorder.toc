@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Recorder
 ## Notes: Records quests, routes and world data while you play, for authoring Polestar guides. /psrec
 ## Title-deDE: Polestar Recorder

@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Nav (Eastern Kingdoms)
 ## Notes: 3D walking maps of the Eastern Kingdoms for Polestar's arrow, compiled from 3D navigation meshes and game client data. Loaded on demand on that continent.
 ## Title-deDE: Polestar Navigation (Östliche Königreiche)

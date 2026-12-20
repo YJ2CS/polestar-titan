@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Language
 ## Notes: Part of Polestar: keeps the language chosen in the settings where Polestar reads it as it loads, so all of Polestar shows in it.
 ## Title-deDE: Polestar-Sprache

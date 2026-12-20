@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Guides (Alliance)
 ## Notes: Alliance guides of Polestar Guides, with each Alliance race's walks. Loaded on demand for Alliance characters.
 ## Title-deDE: Polestar Guides (Allianz)

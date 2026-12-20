@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Item Data
 ## Notes: Item stats for Polestar's gear advice. Loaded on demand.
 ## Title-deDE: Polestar Gegenstandsdaten

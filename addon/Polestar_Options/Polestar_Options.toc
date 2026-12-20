@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Settings
 ## Notes: Part of Polestar: the settings window, its look pages and their previews. Loaded when you open the settings.
 ## Title-deDE: Polestar-Einstellungen

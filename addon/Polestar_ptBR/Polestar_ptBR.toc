@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar - Portuguese (Brazil)
 ## Notes: Guide texts and the game's names (quests, NPCs, objects, items, instances and more) in Portuguese (Brazil) for Polestar. Loaded on demand on a Portuguese (Brazil) client.
 ## Title-deDE: Polestar - Portugiesisch (Brasilien)

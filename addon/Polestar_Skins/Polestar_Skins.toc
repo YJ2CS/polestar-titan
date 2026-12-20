@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar Skins
 ## Notes: Part of Polestar: its ten skins and the Atlas layout. Loaded when you use one of them or the settings list them.
 ## Title-deDE: Polestar-Skins

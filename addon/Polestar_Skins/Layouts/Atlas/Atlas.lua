@@ -2579,7 +2579,7 @@ local function stepHeader(person, width)
 	if not own._header then
 		own._header = {
 			font = { person.Name:GetFont() },
-			wrap = person.Name:CanWordWrap(),
+			wrap = (person.Name.CanWordWrap and person.Name:CanWordWrap()) ~= false,
 			name = { person.Name:GetPoint(1) },
 			where = { person.Where:GetPoint(1) },
 			justify = person.Where:GetJustifyH(),

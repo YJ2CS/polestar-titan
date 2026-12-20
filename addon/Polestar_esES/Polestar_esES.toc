@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 38002
 ## Title: Polestar - Spanish (Spain)
 ## Notes: Guide texts and the game's names (quests, NPCs, objects, items, instances and more) in Spanish (Spain) for Polestar. Loaded on demand on a Spanish (Spain) client.
 ## Title-deDE: Polestar - Spanisch (Spanien)
